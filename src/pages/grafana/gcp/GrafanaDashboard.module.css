@@ -1,0 +1,86 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 equal-width columns */
+  grid-template-rows: auto auto; /* 2 rows */
+  gap: 10px; /* Space between items */
+}
+
+.item {
+  padding: 20px;
+  background-color: #f0f0f0;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+.panel {
+  background: #2e2e2e;
+  color: white;
+  border-radius: 8px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .panel {
+    width: 100%;
+  }
+}
+
+.parentContainer{ 
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+
+}
+
+.flexContainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-left: 5px;
+}
+
+.flexItem {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  height: 220px;
+  /* background: linear-gradient(to right, #bbd2c5, #536976, #292e49); */
+  background: #fff;
+}
+
+.flexItemNetWork {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  height: 260px;
+  /* background: linear-gradient(to right, #ad5389, #3c1053); */
+  background: #fff;
+}
+
+.flexItemResource {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  height: 260px;
+  /* background: linear-gradient(to right, #20002c, #cbb4d4); */
+  background: #fff;
+}
+
+.collapsible { 
+  background-color: #f1f1f1;
+  color: #444;
+  cursor: pointer;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+
+}

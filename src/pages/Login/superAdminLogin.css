@@ -1,0 +1,201 @@
+/* Full-Screen Layout */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.login-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    /* color: white; */
+}
+
+/* Left Section */
+.left-section {
+    width: 50%;
+    background: linear-gradient(135deg, #4368C1, #4368C1);
+    /* color: white; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* padding: 20px; */
+}
+
+.logo-container img {
+    width: 374.28px;
+    Height: 383.45px;
+    Top: 208.57px;
+    Left: 173px;
+
+}
+
+.logo-container h1 {
+    margin-top: 20px;
+    font-size: 22px;
+    max-width: 100%;
+}
+
+/* Right Section */
+.right-section {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    margin-top: 0;
+    min-height: 0;
+    /* left: 110px; */
+}
+
+/* .right-section-img {
+    position: absolute;
+    top: 32px;
+    left: 1022px;
+    width: 117px;
+
+} */
+
+/* Role Switch */
+.role-switch {
+    position: relative;
+    left: 15px;
+    display: flex;
+    width: 100%;
+    max-width: 484px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+
+
+/* Login Box */
+.login-box {
+    width: 100%;
+    max-width: 457px;
+    padding: 5px;
+    /* background: white; */
+    /* box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); */
+    border-radius: 8px;
+}
+
+.login-box h2 {
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: gray;
+    font-size: 14px;
+}
+
+/* Form Inputs */
+.login-box label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Extra Options */
+.extra-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.extra-options a {
+    color: #6a1b9a;
+    text-decoration: none;
+}
+
+/* Login Button */
+.login-btn {
+    width: 106%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #4368C1;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Register & Superadmin */
+.register {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.superadmin {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.superadmin a {
+    color: #6a1b9a;
+    text-decoration: none;
+}
+
+hr {
+    margin: 15px 0;
+    border: 0;
+    height: 1px;
+    background: #ddd;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+     margin-top: 12px; 
+    font-family: Arial, sans-serif;
+    position: relative;
+    left: -6px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #333;
+    position: absolute;
+    margin-left: 25px;
+    margin-bottom: 12px;
+}
+
+.checkbox-input {
+    margin-right: 5px;
+    cursor: pointer;
+    width: 20px !important;
+}
+
+.forgot-password {
+    font-size: 14px;
+    color: #007bff;
+    text-decoration: none;
+    margin-right: -30px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}

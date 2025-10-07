@@ -1,0 +1,51 @@
+{
+  "name": "vite-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cost-explorer": "^3.818.0",
+    "@azure/msal-browser": "^4.14.0",
+    "@azure/msal-react": "^3.0.14",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/icons-material": "^6.4.12",
+    "@mui/material": "^6.4.12",
+    "axios": "^1.10.0",
+    "chart.js": "^4.4.9",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "react": "^18.3.1",
+    "react-collapsible": "^2.10.0",
+    "react-dom": "^18.3.1",
+    "react-grid-layout": "^1.5.1",
+    "react-hook-form": "^7.56.4",
+    "react-icons": "^5.5.0",
+    "react-markdown": "^10.1.0",
+    "react-minimal-pie-chart": "^9.1.1",
+    "react-router-dom": "^7.4.0",
+    "react-select": "^5.10.1",
+    "react-speech-recognition": "^4.0.1",
+    "recharts": "^2.15.4",
+    "vite": "^5.4.19"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.5.0",
+    "eslint": "^9.21.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^15.15.0",
+    "vite-plugin-externalize-dependencies": "^1.0.1",
+    "vite-plugin-externalize-deps": "^0.9.0",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}

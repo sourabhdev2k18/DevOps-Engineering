@@ -1,0 +1,21 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: black;
+  height: fit-content;
+  border-radius: 5px;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: rgba(255, 99, 132, 0.5);
+}
+
+tfoot td {
+  font-weight: bold;
+  background-color: rgba(54, 162, 235, 0.5);
+}

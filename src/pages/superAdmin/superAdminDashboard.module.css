@@ -1,0 +1,26 @@
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 40px;
+    padding-bottom: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    height: calc(100vh - 100px);
+    overflow-y: auto;  
+  }
+  .panel {
+    color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid green;
+    flex: 1 1 calc(33.333% - 20px);
+  }
+  .panel h2 {
+    color: black;
+    margin-top: 0;
+  }
+   .panel p {
+    color: black;
+    margin-top: 0;
+  }

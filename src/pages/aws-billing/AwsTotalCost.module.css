@@ -1,0 +1,18 @@
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  grid-template-rows: repeat(2, 1fr);    /* 2 rows */
+  gap: 24px;                             /* space between cards */
+  width: 100%;
+  max-width: 600px;                      /* optional, for demo */
+  margin: 0 auto;     
+  /* background-color: #9da993;                   */
+}
+
+.cardGrid2 {
+display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  gap: 16px;                      /* Space between cards */
+  width: 100%;
+  align-items: stretch;                      
+}
